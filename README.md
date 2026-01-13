@@ -3,4 +3,4 @@
 
   - feature-A
   - fix-B
-  - faeture-B
+  - feature-C
